@@ -2,6 +2,12 @@ class Mo < Formula
   desc "Command-line client"
   homepage "https://gomomento.ai"
 
+  bottle do
+    root_url "https://github.com/momentohq/homebrew-tap/releases/download/mo-0.243.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "dbb7b201895282cebc2076e71fd58277c2118b8d539e7ddb2f7d1497d9b6306a"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "e3683ec20f4c197442242207263b620630e2e9b58b61dc6ec1bfdd82747be545"
+  end
+
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/momentohq/homebrew-tap/releases/download/mo-src-0.243.0/mo-0.243.0-x86_64-apple-darwin.tar.gz"
