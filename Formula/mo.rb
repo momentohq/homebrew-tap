@@ -2,31 +2,25 @@ class Mo < Formula
   desc "Command-line client"
   homepage "https://gomomento.ai"
 
-  bottle do
-    root_url "https://github.com/momentohq/homebrew-tap/releases/download/mo-0.275.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "13e5ee869bb782295b773c885dfaaacc35364e0264ce36bcd259b43720f2f3ea"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "ad82808a7300910116598827aab53ccd8ef1f0d8f9d65e3fd5172b6201b06908"
-  end
-
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/momentohq/homebrew-tap/releases/download/mo-src-0.275.0/mo-0.275.0-x86_64-apple-darwin.tar.gz"
-      sha256 "2ed48e1b97adfc69378209000290df2e2f1345c7fc2aa531c33434345cb2d010"
+      url "https://github.com/momentohq/homebrew-tap/releases/download/mo-src-0.276.0/mo-0.276.0-x86_64-apple-darwin.tar.gz"
+      sha256 "41749bc4e49d6123902637fc4831b937294d94d6765cd09d2b2e11e688282444"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/momentohq/homebrew-tap/releases/download/mo-src-0.275.0/mo-0.275.0-aarch64-apple-darwin.tar.gz"
-      sha256 "23daf4724dbfac723d3e5527f6474361984fc4dfb897007343cb4df619b3559b"
+      url "https://github.com/momentohq/homebrew-tap/releases/download/mo-src-0.276.0/mo-0.276.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4b3b58dc4b21c5c3c036f93ed76ff917a4e5f4f29e3fc8971be857c5401cffda"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/momentohq/homebrew-tap/releases/download/mo-src-0.275.0/mo-0.275.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c8f1143c2994c4fa53b26fa5bdac96478dfcf0f5ee2baa69cd471d96b5d24059"
+      url "https://github.com/momentohq/homebrew-tap/releases/download/mo-src-0.276.0/mo-0.276.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "566df20f05c25fcb163fa349dbebbc00f884e580bb58279aaa1c98c6bd614a85"
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/momentohq/homebrew-tap/releases/download/mo-src-0.275.0/mo-0.275.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "89655ae906b45e7efdc009ff3aa37eb3ecdb1b0da59b5f3c6975b1402a04c4ee"
+      url "https://github.com/momentohq/homebrew-tap/releases/download/mo-src-0.276.0/mo-0.276.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c14c2936fcdd897afc73cb2bc5c2f1f62a6a150f9d3ab8807392ed648f11e9a3"
     end
   end
 
